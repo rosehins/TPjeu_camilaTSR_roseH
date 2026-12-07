@@ -5,6 +5,6 @@ public class GestionnaireScenes : MonoBehaviour
 {
  public void CommencerJeu()
     {
-        SceneManager.LoadScene("Niveau1");
+        SceneManager.LoadScene("Transition0-1");
     }
 }

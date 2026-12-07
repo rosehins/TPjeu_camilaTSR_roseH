@@ -190244,7 +190244,7 @@ GameObject:
   - component: {fileID: 1505949301}
   m_Layer: 0
   m_Name: Lumiere (2)
-  m_TagString: Untagged
+  m_TagString: lumiere
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -190258,7 +190258,7 @@ Transform:
   m_GameObject: {fileID: 1505949299}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 53.47679, y: 5.38001, z: -53.29148}
+  m_LocalPosition: {x: 64.97679, y: 5.38001, z: -53.29148}
   m_LocalScale: {x: 2.1756, y: 2.1756, z: 2.1756}
   m_ConstrainProportionsScale: 0
   m_Children: []
