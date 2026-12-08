@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class CollecterObj : MonoBehaviour
 {
-    private void OnControllerColliderHit(ControllerColliderHit hit)
+    private void OnTriggerEnter(Collider hit)
     {
         Debug.Log("Contact avec : " + hit.gameObject.name);
 
@@ -12,3 +12,4 @@ public class CollecterObj : MonoBehaviour
         }
     }
 }
+

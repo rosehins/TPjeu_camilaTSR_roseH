@@ -119,6 +119,74 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1 &158217158
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 158217160}
+  - component: {fileID: 158217159}
+  m_Layer: 0
+  m_Name: TransitionManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &158217159
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158217158}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b0a0e18d9654cd94a8c61db2fcb3a9ca, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TransitionManager
+  continuerAction:
+    m_Name: Continuer
+    m_Type: 0
+    m_ExpectedControlType: 
+    m_Id: 465810ba-56e9-48ab-90df-6e1e08657562
+    m_Processors: 
+    m_Interactions: 
+    m_SingletonActionBindings:
+    - m_Name: 
+      m_Id: ffdb8a36-a360-4c33-baac-c5870d49be26
+      m_Path: <Keyboard>/space
+      m_Interactions: 
+      m_Processors: 
+      m_Groups: 
+      m_Action: Continuer
+      m_Flags: 0
+    m_Flags: 0
+    m_Priority: 0
+  texteHistoire: {fileID: 0}
+  textes:
+  - "Le premier objet est en s\xE9curit\xE9\u2026 "
+  - "Le prochain objet, un grimoire magique dangereux, se trouve dans le labyrinthe
+    m\xE9di\xE9val, connu pour sa capacit\xE9 \xE0 utiliser la magie provenant des
+    objets magiques\u2026"
+--- !u!4 &158217160
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 158217158}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 353.0593, y: 0, z: 3450.8662}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &293627232
 GameObject:
   m_ObjectHideFlags: 0
@@ -1055,3 +1123,4 @@ SceneRoots:
   - {fileID: 661856395}
   - {fileID: 293627236}
   - {fileID: 1807804888}
+  - {fileID: 158217160}
