@@ -11,5 +11,6 @@ public class CollecterObj : MonoBehaviour
             Debug.Log("Le joueur a heurté une lumiere.");
         }
     }
+   
 }
 

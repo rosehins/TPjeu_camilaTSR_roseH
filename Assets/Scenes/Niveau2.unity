@@ -75011,7 +75011,7 @@ GameObject:
   - component: {fileID: 1148431070}
   m_Layer: 0
   m_Name: Lumiere
-  m_TagString: Untagged
+  m_TagString: lumiere
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -79926,6 +79926,7 @@ GameObject:
   - component: {fileID: 1208186472}
   - component: {fileID: 1208186471}
   - component: {fileID: 1208186475}
+  - component: {fileID: 1208186476}
   m_Layer: 0
   m_Name: Joueur
   m_TagString: Untagged
@@ -80101,6 +80102,29 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e0f194d75ce20140ac3d471fb53470c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollecterObj
+--- !u!136 &1208186476
+CapsuleCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1208186469}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 2
+  m_Radius: 0.5
+  m_Height: 7.39
+  m_Direction: 1
+  m_Center: {x: 0, y: 3.8, z: 0}
 --- !u!1001 &1208642401
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -104286,7 +104310,7 @@ GameObject:
   - component: {fileID: 1519597604}
   m_Layer: 0
   m_Name: Lumiere (2)
-  m_TagString: Untagged
+  m_TagString: lumiere
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0

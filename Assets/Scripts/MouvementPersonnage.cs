@@ -28,7 +28,7 @@ public class MouvementPersonnage : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        Debug.Log(transform.position);
+        //Debug.Log(transform.position);
     Vector2 deplacement = deplacementPerso.ReadValue<Vector2>();
 
         Vector3 mouvement = transform.right * deplacement.x + transform.forward * deplacement.y;
