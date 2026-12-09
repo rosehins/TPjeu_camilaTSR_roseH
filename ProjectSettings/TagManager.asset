@@ -5,6 +5,9 @@ TagManager:
   serializedVersion: 3
   tags:
   - lumiere
+  - portail
+  - portailniv1
+  - portailniv3
   layers:
   - Default
   - TransparentFX

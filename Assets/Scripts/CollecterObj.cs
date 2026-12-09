@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class CollecterObj : MonoBehaviour
 {
@@ -9,6 +10,7 @@ public class CollecterObj : MonoBehaviour
         if (hit.gameObject.CompareTag("lumiere"))
         {
             Debug.Log("Le joueur a heurté une lumiere.");
+            Destroy(hit.gameObject);
         }
     }
    
