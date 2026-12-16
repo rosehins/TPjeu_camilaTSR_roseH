@@ -8,6 +8,7 @@ TagManager:
   - portail
   - portailniv1
   - portailniv3
+  - arme
   layers:
   - Default
   - TransparentFX

@@ -661,7 +661,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
-  texteHistoire: {fileID: 0}
+  texteHistoire: {fileID: 1130475646}
   textes:
   - "Avec leurs pouvoirs retrouv\xE9s, les trois objets retrouv\xE9s et remis \xE0
     leurs places, les trois s\u0153urs peuvent finalement relaxer. \r\n"

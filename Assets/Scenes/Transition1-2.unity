@@ -166,7 +166,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
-  texteHistoire: {fileID: 0}
+  texteHistoire: {fileID: 405285122}
   textes:
   - "Le premier objet est en s\xE9curit\xE9\u2026 "
   - "Le prochain objet, un grimoire magique dangereux, se trouve dans le labyrinthe
