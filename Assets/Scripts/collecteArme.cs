@@ -37,7 +37,7 @@ public class collecteArme : MonoBehaviour
 
     private void MettreAJourTexte()
     {
-        texteArme.text = $"✿  Retrouve le bouclier perdu' {armeCollecter}/{armeTotale}";
+        texteArme.text = $"✿  Retrouve l'arme perdu' {armeCollecter}/{armeTotale}";
     }
 
     public int NombreArmesCollectees
