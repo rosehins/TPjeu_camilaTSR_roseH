@@ -3,6 +3,17 @@ using UnityEngine.SceneManagement;
 
 public class CollecterObj : MonoBehaviour
 {
+
+    [SerializeField] public AudioClip sonLumiere;
+    [SerializeField] public AudioClip sonArme;
+
+    private AudioSource audioSource;
+
+    private void Start()
+    {
+        audioSource = GetComponent<AudioSource>();
+    }
+
     private void OnTriggerEnter(Collider hit)
     {
         Debug.Log("Contact avec : " + hit.gameObject.name);
@@ -13,6 +24,8 @@ public class CollecterObj : MonoBehaviour
 
             TexteLumiere3.Instance.CollectLumieres();
 
+            audioSource.PlayOneShot(sonLumiere);
+
             Destroy(hit.gameObject);
         }
 
@@ -21,6 +34,8 @@ public class CollecterObj : MonoBehaviour
             Debug.Log("Le joueur a heurté une arme.");
 
             collecteArme.Instance.CollectArmes();
+
+            audioSource.PlayOneShot(sonArme);
 
             Destroy(hit.gameObject);
         }

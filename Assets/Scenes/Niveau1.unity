@@ -3402,6 +3402,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 2e0f194d75ce20140ac3d471fb53470c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CollecterObj
+  sonLumiere: {fileID: 8300000, guid: 43b69db0158b2ce49b1ddc17f41dd4d4, type: 3}
+  sonArme: {fileID: 8300000, guid: 4b0286505e72df74ca7dd8b0cf51ae90, type: 3}
 --- !u!114 &33115244
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3450,7 +3452,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
-  sensibiliteSouris: 15
+  sensibiliteSouris: 13
   camera: {fileID: 231304417}
   corps: {fileID: 33115247}
 --- !u!114 &33115245
@@ -3515,7 +3517,7 @@ MonoBehaviour:
       m_Flags: 8
     m_Flags: 0
     m_Priority: 0
-  vitesseDeplacement: 8
+  vitesseDeplacement: 9
 --- !u!143 &33115246
 CharacterController:
   m_ObjectHideFlags: 0
@@ -3570,6 +3572,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bafd1b005e2327f44b51d61aab5ebcec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PortailNiv1
+  sonPortail1: {fileID: 8300000, guid: 6a2d2506f09ce9741a84acd1e1bbaf6c, type: 3}
 --- !u!82 &33115249
 AudioSource:
   m_ObjectHideFlags: 0
@@ -130703,6 +130706,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: bafd1b005e2327f44b51d61aab5ebcec, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PortailNiv1
+  sonPortail1: {fileID: 8300000, guid: 6a2d2506f09ce9741a84acd1e1bbaf6c, type: 3}
 --- !u!1001 &1112523096
 PrefabInstance:
   m_ObjectHideFlags: 0
