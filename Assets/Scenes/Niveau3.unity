@@ -38618,7 +38618,7 @@ MonoBehaviour:
       m_Flags: 0
     m_Flags: 0
     m_Priority: 0
-  sensibiliteSouris: 13
+  sensibiliteSouris: 1
   camera: {fileID: 308672964}
   corps: {fileID: 724397359}
 --- !u!114 &724397357
@@ -38683,7 +38683,7 @@ MonoBehaviour:
       m_Flags: 8
     m_Flags: 0
     m_Priority: 0
-  vitesseDeplacement: 9
+  vitesseDeplacement: 12
 --- !u!143 &724397358
 CharacterController:
   m_ObjectHideFlags: 0
